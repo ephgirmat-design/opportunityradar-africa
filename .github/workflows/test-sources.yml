@@ -1,6 +1,9 @@
 name: Test source registry (manual)
 on:
   workflow_dispatch:
+  push:
+    branches: [feature/source-registry]
+    paths: ['scripts/test-sources.mjs','data/sources-registry.json','.github/workflows/test-sources.yml']
 permissions:
   contents: read
 jobs:
