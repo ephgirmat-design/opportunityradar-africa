@@ -1,0 +1,21 @@
+{
+  "note": "Hand-verified on 30 Nov 2026. Used only to score the pilot, never published.",
+  "expected_open": [
+    {
+      "name": "GEF SGP OP8 Ethiopia",
+      "url_contains": "eighth-operational-phase-gef-small-grants",
+      "deadline": "2026-12-31"
+    },
+    {
+      "name": "IKI Small Grants 8th call",
+      "url_contains": "iki-small-grants-8th-call",
+      "deadline": "2027-01-08"
+    }
+  ],
+  "expected_closed": [
+    {
+      "name": "Elrha HHCC Ethiopia anchor EOI (closed 20 Nov 2026)",
+      "url_contains": "anchor-institution"
+    }
+  ]
+}

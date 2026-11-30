@@ -66,7 +66,13 @@
       "scope": "ODA-eligible countries",
       "method": "to_test",
       "status": "untested",
-      "notes": ""
+      "notes": "",
+      "seeds": [
+        "https://www.international-climate-initiative.com/en/iki-media/news/",
+        "https://www.international-climate-initiative.com/en/find-funding/"
+      ],
+      "link_pattern": "/en/(iki-media/news|find-funding)/[^/?#]+/?$",
+      "link_keywords": "call|grant|proposal|funding|apply"
     },
     {
       "id": "iki-small-grants",
@@ -99,7 +105,12 @@
       "scope": "Ethiopia",
       "method": "to_test",
       "status": "untested",
-      "notes": ""
+      "notes": "",
+      "seeds": [
+        "https://www.undp.org/ethiopia/publications"
+      ],
+      "link_pattern": "/ethiopia/publications/[^/?#]+",
+      "link_keywords": "call|proposal|grant|template|tender"
     },
     {
       "id": "gcf",
@@ -121,7 +132,12 @@
       "scope": "developing countries",
       "method": "to_test",
       "status": "untested",
-      "notes": ""
+      "notes": "",
+      "seeds": [
+        "https://www.adaptation-fund.org/apply-funding/"
+      ],
+      "link_pattern": "/(apply-funding|funding)/[^/?#]+",
+      "link_keywords": "call|proposal|funding|apply"
     },
     {
       "id": "afdb",
@@ -154,7 +170,12 @@
       "scope": "humanitarian research",
       "method": "to_test",
       "status": "untested",
-      "notes": ""
+      "notes": "",
+      "seeds": [
+        "https://www.elrha.org/funding-opportunities"
+      ],
+      "link_pattern": "/funding-opportunit(y|ies)/[^/?#]+",
+      "link_keywords": ""
     },
     {
       "id": "wellcome",
@@ -165,7 +186,12 @@
       "scope": "global",
       "method": "to_test",
       "status": "untested",
-      "notes": ""
+      "notes": "",
+      "seeds": [
+        "https://wellcome.org/research-funding/schemes"
+      ],
+      "link_pattern": "/research-funding/schemes/[^/?#]+",
+      "link_keywords": ""
     },
     {
       "id": "commonwealth-foundation",
@@ -187,7 +213,12 @@
       "scope": "partner countries",
       "method": "to_test",
       "status": "untested",
-      "notes": ""
+      "notes": "",
+      "seeds": [
+        "https://www.enabel.be/grants/"
+      ],
+      "link_pattern": "/grants/[^/?#]+",
+      "link_keywords": ""
     },
     {
       "id": "unodc-ngos",
