@@ -68,11 +68,13 @@
       "status": "untested",
       "notes": "",
       "seeds": [
+        "https://www.international-climate-initiative.com/en/find-funding/small-grants/",
+        "https://www.international-climate-initiative.com/en/find-funding/small-grants/small-grants-2026/",
         "https://www.international-climate-initiative.com/en/iki-media/news/",
         "https://www.international-climate-initiative.com/en/find-funding/"
       ],
-      "link_pattern": "/en/(iki-media/news|find-funding)/[^/?#]+/?$",
-      "link_keywords": "call|grant|proposal|funding|apply"
+      "link_pattern": "/en/(iki-media/news|find-funding/small-grants)/[^/?#]+/?$",
+      "link_keywords": "small.grants|call|proposal|funding|apply"
     },
     {
       "id": "iki-small-grants",
@@ -215,10 +217,11 @@
       "status": "untested",
       "notes": "",
       "seeds": [
+        "https://www.enabel.be/?p=17686",
         "https://www.enabel.be/grants/"
       ],
-      "link_pattern": "/grants/[^/?#]+",
-      "link_keywords": ""
+      "link_pattern": null,
+      "link_keywords": "call.for.proposal|grant|subsid"
     },
     {
       "id": "unodc-ngos",
