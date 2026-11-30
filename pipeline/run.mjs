@@ -5,7 +5,7 @@ const UA='OpportunityRadarAfricaBot/0.1 (non-commercial; source check)';const to
 const PILOT=(process.env.PILOT||'iki,undp-ethiopia-publications,elrha,wellcome,enabel,adaptation-fund,gef-sgp,gcf,commonwealth-foundation,unwomen-procurement,afdb,wcva-wales-africa,sanofi-foundation,unodc-ngos,eeas-ethiopia').split(',');
 const KEYWORDS=/(call|proposal|grant|funding|apply|tender|opportunit|fund)/i;const MAX_PAGES=Number(process.env.MAX_PAGES||12);
 const strip=h=>h.replace(/<script[\s\S]*?<\/script>/gi,' ').replace(/<style[\s\S]*?<\/style>/gi,' ').replace(/<[^>]+>/g,' ').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim();
-async function get(url){const c=new AbortController();const t=setTimeout(()=>c.abort(),20000);try{const r=await fetch(url,{headers:{'user-agent':UA},redirect:'follow',signal:c.signal});return{ok:r.ok,url:r.url,html:r.ok?await r.text():''}}catch{return{ok:false,url,html:''}}finally{clearTimeout(t)}}
+async function get(url){const c=new AbortController();const t=setTimeout(()=>c.abort(),20000);try{const r=await fetch(url,{headers:{'user-agent':UA},redirect:'follow',signal:c.signal});const html=r.ok?await r.text():'';if(process.env.DIAG)console.log('DIAG',url.slice(0,90),'status',r.status,'final',r.url.slice(0,80),'bytes',html.length,'anchors',(html.match(/<a\s/gi)||[]).length);return{ok:r.ok,url:r.url,html}}catch(e){if(process.env.DIAG)console.log('DIAG',url.slice(0,90),'error',String(e.cause?.code||e.message));return{ok:false,url,html:''}}finally{clearTimeout(t)}}
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const reg=JSON.parse(readFileSync('data/sources-registry.json','utf8')).sources.filter(s=>PILOT.includes(s.id));
 mkdirSync('out',{recursive:true});const published=[],held=[];

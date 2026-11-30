@@ -18,6 +18,9 @@ jobs:
       - run: node pipeline/run.mjs
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DIAG: "1"
+          PILOT: gef-sgp,afdb,unodc-ngos,unwomen-procurement,sanofi-foundation,eeas-ethiopia
+          MAX_PAGES: "3"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
