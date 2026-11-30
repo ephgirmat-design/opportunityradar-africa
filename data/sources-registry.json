@@ -96,13 +96,13 @@
       "scope": "country programmes",
       "method": "to_test",
       "status": "untested",
-      "notes": "",
+      "notes": "GEF SGP runs per country on undp.org; Ethiopia pages used.",
       "seeds": [
-        "https://sgp.undp.org/",
-        "https://sgp.undp.org/news-and-events/"
+        "https://www.undp.org/ethiopia/news",
+        "https://www.undp.org/ethiopia/projects"
       ],
-      "link_pattern": null,
-      "link_keywords": "call|proposal|grant|apply"
+      "link_pattern": "/ethiopia/(news|projects|publications)/[^/?#]+",
+      "link_keywords": "small.grants|gef|call.for.proposal"
     },
     {
       "id": "undp-ethiopia-publications",
@@ -273,11 +273,11 @@
       "status": "untested",
       "notes": "",
       "seeds": [
-        "https://www.unwomen.org/en/about-us/procurement",
-        "https://www.unwomen.org/en/about-us/grants"
+        "https://africa.unwomen.org/en/node",
+        "https://untf.unwomen.org/en/grant-giving/call-for-proposals"
       ],
       "link_pattern": null,
-      "link_keywords": "call|proposal|grant|apply"
+      "link_keywords": "call.for.(proposal|application)|small.grants"
     },
     {
       "id": "wcva-wales-africa",
@@ -531,10 +531,12 @@
       "status": "untested",
       "notes": "",
       "seeds": [
+        "https://www.eeas.europa.eu/delegations/ethiopia/call-proposals-digital-transformation_en",
+        "https://www.eeas.europa.eu/delegations/ethiopia/supporting-cso-role-sustainable-and-inclusive-development-and-global-gateway-investments_en",
         "https://www.eeas.europa.eu/delegations/ethiopia_en"
       ],
-      "link_pattern": "/delegations/ethiopia/[^/?#]+",
-      "link_keywords": "call|proposal|grant|funding|apply"
+      "link_pattern": "/delegations/ethiopia/[^/?#]+_en$",
+      "link_keywords": "call|proposal|grant|csf|civil.society"
     }
   ]
 }
