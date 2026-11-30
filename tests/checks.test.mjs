@@ -1,0 +1,12 @@
+import test from'node:test';import assert from'node:assert/strict';import{checkCandidate,dateVariants,ethiopiaStatus,deadlineInPage}from'../pipeline/checks.mjs';
+const page='GEF Small Grants Programme OP8. Locally registered not-for-profit NGOs, CSOs and CBOs only. Deadline: 31 December 2026. Priority landscapes in Ethiopia.';
+const good={is_call:true,title:'GEF Small Grants Programme OP8',deadline:'2026-12-31',eligibility_quote:'Locally registered not-for-profit NGOs, CSOs and CBOs only',countries_quote:'Priority landscapes in Ethiopia'};
+const ctx={sourceUrl:'https://sgp.undp.org',pageUrl:'https://sgp.undp.org/call',pageText:page,today:'2026-11-30'};
+test('passes a fully supported candidate',()=>{const r=checkCandidate(good,ctx);assert.equal(r.ok,true);assert.equal(r.ethiopia_status,'Eligible')});
+test('holds a deadline the page does not contain',()=>assert.ok(checkCandidate({...good,deadline:'2027-01-15'},ctx).fails.includes('deadline_not_in_page')));
+test('holds past deadlines',()=>assert.ok(checkCandidate(good,{...ctx,today:'2027-01-01'}).fails.includes('deadline_passed')));
+test('holds invented eligibility wording',()=>assert.ok(checkCandidate({...good,eligibility_quote:'All NGOs worldwide may apply'},ctx).fails.includes('eligibility_quote_not_in_page')));
+test('holds links off the source site and non-HTTPS',()=>{const r=checkCandidate(good,{...ctx,pageUrl:'http://evil.example/x'});assert.ok(r.fails.includes('url_not_https')&&r.fails.includes('url_not_on_source_site'))});
+test('holds non-calls and missing deadlines',()=>{assert.ok(checkCandidate({...good,is_call:false},ctx).fails.includes('not_a_call'));assert.ok(checkCandidate({...good,deadline:''},ctx).fails.includes('deadline_missing_or_invalid'))});
+test('date formats are recognised',()=>{assert.ok(dateVariants('2026-12-31').includes('31 Dec 2026'));assert.ok(deadlineInPage('closes December 31, 2026','2026-12-31'))});
+test('group wording is never Eligible',()=>{assert.equal(ethiopiaStatus('open to developing countries'),'Check');assert.equal(ethiopiaStatus('Global South organisations'),'Check');assert.equal(ethiopiaStatus('least developed countries'),'Likely');assert.equal(ethiopiaStatus('NGOs in Ethiopia and Kenya'),'Eligible');assert.equal(ethiopiaStatus('organisations in Benin'),'Check')});
