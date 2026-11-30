@@ -95,8 +95,8 @@
       "kind": "funding",
       "scope": "country programmes",
       "method": "to_test",
-      "status": "untested",
-      "notes": "GEF SGP runs per country on undp.org; Ethiopia pages used.",
+      "status": "address_needed",
+      "notes": "undp.org/ethiopia/news returns 404 and /projects returns 403 on 1 Dec 2026; publications page works.",
       "seeds": [
         "https://www.undp.org/ethiopia/news",
         "https://www.undp.org/ethiopia/projects"
@@ -161,8 +161,8 @@
       "kind": "funding+jobs",
       "scope": "Africa",
       "method": "to_test",
-      "status": "untested",
-      "notes": "",
+      "status": "blocked",
+      "notes": "Blocked (HTTP 403) for automated readers on 1 Dec 2026. Respect the block; use ReliefWeb or lead sources instead.",
       "seeds": [
         "https://www.afdb.org/en/news-and-events/call-for-proposals"
       ],
@@ -254,8 +254,8 @@
       "kind": "funding",
       "scope": "global",
       "method": "to_test",
-      "status": "untested",
-      "notes": "",
+      "status": "address_needed",
+      "notes": "Guessed address returned 404 on 1 Dec 2026; needs the correct address.",
       "seeds": [
         "https://www.unodc.org/unodc/en/ngos/ngo-opportunities.html"
       ],
@@ -270,8 +270,8 @@
       "kind": "funding",
       "scope": "global",
       "method": "to_test",
-      "status": "untested",
-      "notes": "",
+      "status": "blocked",
+      "notes": "Blocked (HTTP 403) for automated readers on 1 Dec 2026. Respect the block.",
       "seeds": [
         "https://africa.unwomen.org/en/node",
         "https://untf.unwomen.org/en/grant-giving/call-for-proposals"
@@ -303,8 +303,8 @@
       "kind": "funding",
       "scope": "selected countries",
       "method": "to_test",
-      "status": "untested",
-      "notes": "",
+      "status": "address_needed",
+      "notes": "Guessed address returned 404 on 1 Dec 2026; needs the correct address.",
       "seeds": [
         "https://www.foundation-sanofi.com/en/our-actions/calls-for-projects"
       ],
