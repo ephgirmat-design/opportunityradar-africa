@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [feature/source-registry]
-    paths: ['.github/workflows/pilot.yml']
+    paths: ['.github/workflows/pilot.yml','pipeline/**']
 permissions:
   contents: read
 jobs:

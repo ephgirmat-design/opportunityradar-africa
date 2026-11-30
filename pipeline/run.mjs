@@ -16,4 +16,7 @@ for(const s of reg){const list=await get(s.url);if(!list.ok){held.push({source:s
     const chk=checkCandidate(c,{sourceUrl:s.url,pageUrl:p.url,pageText:text,today});
     (chk.ok?published:held).push({source:s.id,url:p.url,candidate:c,ethiopia_status:chk.ethiopia_status,fails:chk.fails})}}
 writeFileSync('out/published-candidates.json',JSON.stringify(published,null,2));writeFileSync('out/held.json',JSON.stringify(held,null,2));
+const tally={};for(const h of held){for(const r of (h.reason?[h.reason.split(':')[0]]:h.fails))tally[h.source+' | '+r]=(tally[h.source+' | '+r]||0)+1}
+console.log('HELD REASONS',JSON.stringify(tally,null,1));
+for(const h of held.slice(0,40))console.log('HELD',h.source,(h.url||'').slice(0,90),'|',h.reason||h.fails.join(','),'|',h.candidate?('title='+String(h.candidate.title).slice(0,50)+' deadline='+h.candidate.deadline):'');
 console.log(`passed all checks: ${published.length}; held: ${held.length}`);
