@@ -1,6 +1,58 @@
 {
   "updated_at": "2026-11-30",
-  "opportunities": [],
+  "opportunities": [
+    {
+      "verified_at": "2026-11-30",
+      "verification_status": "Verified",
+      "status": "Published",
+      "id": "sanofi-climate-youth-2026",
+      "title": "Climate Action & Youth Resilience Grants 2026",
+      "type": "Funding",
+      "organisation": "Sanofi Foundation",
+      "country": "Ethiopia",
+      "sector": "Climate change, health and youth",
+      "summary": "Community-led climate and child health projects in Chad, Ethiopia, Kenya, Malawi, Senegal, Uganda and Zimbabwe. EUR 50,000–100,000 per year for 12–24 months. Concept notes close 11 December at 23:00 CET.",
+      "url": "https://www.foundation-sanofi.com/assets/dot-fs/pages/docs/2026-call-for-proposals-en.pdf",
+      "deadline": "2026-12-11",
+      "eligibility": "Applicant must be based in its project country. Eligible NGOs, civil society, community and youth organisations; at least 80% of budget for local activities.",
+      "amount": "50,000–100,000 per year",
+      "currency": "EUR"
+    },
+    {
+      "verified_at": "2026-11-30",
+      "verification_status": "Verified",
+      "status": "Published",
+      "id": "wcva-wales-africa-2026",
+      "title": "Wales and Africa Grant Scheme",
+      "type": "Funding",
+      "organisation": "WCVA / Welsh Government",
+      "country": "Africa",
+      "sector": "Health, learning, climate and livelihoods",
+      "summary": "GBP 5,000–25,000 for 12-month partnerships with sub-Saharan Africa. The lead applicant must be based in Wales. Closing date: 21 December at 17:00; see provider guidance.",
+      "url": "https://wcva.cymru/funding/wales-and-africa/",
+      "deadline": "2026-12-21",
+      "eligibility": "Wales-based lead working with sub-Saharan African partners. Projects must benefit Wales and fit the scheme themes.",
+      "amount": "5,000–25,000",
+      "currency": "GBP"
+    },
+    {
+      "verified_at": "2026-11-30",
+      "verification_status": "Verified",
+      "status": "Published",
+      "id": "unicef-597245",
+      "title": "Health Manager (MNCH and PHC), P-4, Addis Ababa",
+      "type": "Job",
+      "organisation": "UNICEF",
+      "country": "Ethiopia",
+      "sector": "Public health and programme management",
+      "summary": "Fixed-term leadership role in maternal, newborn and child health and primary health care. Application closes 18 December at 23:55 EAT.",
+      "url": "https://jobs.unicef.org/jobs/health-manager-mnch-and-phc-p-4-ft-00090478-addis-ababa-ethiopia-ethiopia",
+      "deadline": "2026-12-18",
+      "eligibility": "Relevant advanced degree, eight years of relevant experience and fluent English. Additional leadership and programme management requirements apply; read the full vacancy.",
+      "amount": "",
+      "currency": ""
+    }
+  ],
   "sources": [
     {
       "name": "ReliefWeb Jobs",
