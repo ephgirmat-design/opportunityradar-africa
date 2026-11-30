@@ -96,7 +96,13 @@
       "scope": "country programmes",
       "method": "to_test",
       "status": "untested",
-      "notes": ""
+      "notes": "",
+      "seeds": [
+        "https://sgp.undp.org/",
+        "https://sgp.undp.org/news-and-events/"
+      ],
+      "link_pattern": null,
+      "link_keywords": "call|proposal|grant|apply"
     },
     {
       "id": "undp-ethiopia-publications",
@@ -123,7 +129,13 @@
       "scope": "developing countries",
       "method": "to_test",
       "status": "untested",
-      "notes": ""
+      "notes": "",
+      "seeds": [
+        "https://www.greenclimate.fund/work-with-us/",
+        "https://www.greenclimate.fund/about/resource-mobilisation"
+      ],
+      "link_pattern": null,
+      "link_keywords": "call|proposal|grant|funding|apply|request"
     },
     {
       "id": "adaptation-fund",
@@ -150,7 +162,12 @@
       "scope": "Africa",
       "method": "to_test",
       "status": "untested",
-      "notes": ""
+      "notes": "",
+      "seeds": [
+        "https://www.afdb.org/en/news-and-events/call-for-proposals"
+      ],
+      "link_pattern": null,
+      "link_keywords": "call|proposal|grant|apply"
     },
     {
       "id": "undp-procurement",
@@ -204,7 +221,13 @@
       "scope": "Commonwealth countries",
       "method": "to_test",
       "status": "untested",
-      "notes": ""
+      "notes": "",
+      "seeds": [
+        "https://commonwealthfoundation.com/grants/",
+        "https://commonwealthfoundation.com/"
+      ],
+      "link_pattern": null,
+      "link_keywords": "grant|call|apply|open"
     },
     {
       "id": "enabel",
@@ -232,7 +255,12 @@
       "scope": "global",
       "method": "to_test",
       "status": "untested",
-      "notes": ""
+      "notes": "",
+      "seeds": [
+        "https://www.unodc.org/unodc/en/ngos/ngo-opportunities.html"
+      ],
+      "link_pattern": null,
+      "link_keywords": "call|proposal|grant|apply"
     },
     {
       "id": "unwomen-procurement",
@@ -243,7 +271,13 @@
       "scope": "global",
       "method": "to_test",
       "status": "untested",
-      "notes": ""
+      "notes": "",
+      "seeds": [
+        "https://www.unwomen.org/en/about-us/procurement",
+        "https://www.unwomen.org/en/about-us/grants"
+      ],
+      "link_pattern": null,
+      "link_keywords": "call|proposal|grant|apply"
     },
     {
       "id": "wcva-wales-africa",
@@ -254,7 +288,12 @@
       "scope": "Wales-based leads only",
       "method": "to_test",
       "status": "untested",
-      "notes": ""
+      "notes": "",
+      "seeds": [
+        "https://wcva.cymru/funding/wales-and-africa/"
+      ],
+      "link_pattern": null,
+      "link_keywords": "grant|call|apply|fund"
     },
     {
       "id": "sanofi-foundation",
@@ -265,7 +304,12 @@
       "scope": "selected countries",
       "method": "to_test",
       "status": "untested",
-      "notes": ""
+      "notes": "",
+      "seeds": [
+        "https://www.foundation-sanofi.com/en/our-actions/calls-for-projects"
+      ],
+      "link_pattern": null,
+      "link_keywords": "call|project|apply"
     },
     {
       "id": "un-careers",
@@ -475,6 +519,22 @@
       "method": "to_test",
       "status": "untested",
       "notes": "Lead only."
+    },
+    {
+      "id": "eeas-ethiopia",
+      "name": "EU Delegation to Ethiopia",
+      "url": "https://www.eeas.europa.eu/delegations/ethiopia_en",
+      "tier": "1-funder",
+      "kind": "funding",
+      "scope": "Ethiopia",
+      "method": "to_test",
+      "status": "untested",
+      "notes": "",
+      "seeds": [
+        "https://www.eeas.europa.eu/delegations/ethiopia_en"
+      ],
+      "link_pattern": "/delegations/ethiopia/[^/?#]+",
+      "link_keywords": "call|proposal|grant|funding|apply"
     }
   ]
 }

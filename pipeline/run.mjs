@@ -2,7 +2,7 @@
 // Writes only to out/ (uploaded as a workflow artifact). Never commits, never posts.
 import{readFileSync,writeFileSync,mkdirSync}from'node:fs';import{extract}from'./extract.mjs';import{checkCandidate}from'./checks.mjs';
 const UA='OpportunityRadarAfricaBot/0.1 (non-commercial; source check)';const today=new Date().toISOString().slice(0,10);
-const PILOT=(process.env.PILOT||'iki,undp-ethiopia-publications,elrha,wellcome,enabel,adaptation-fund').split(',');
+const PILOT=(process.env.PILOT||'iki,undp-ethiopia-publications,elrha,wellcome,enabel,adaptation-fund,gef-sgp,gcf,commonwealth-foundation,unwomen-procurement,afdb,wcva-wales-africa,sanofi-foundation,unodc-ngos,eeas-ethiopia').split(',');
 const KEYWORDS=/(call|proposal|grant|funding|apply|tender|opportunit|fund)/i;const MAX_PAGES=Number(process.env.MAX_PAGES||12);
 const strip=h=>h.replace(/<script[\s\S]*?<\/script>/gi,' ').replace(/<style[\s\S]*?<\/style>/gi,' ').replace(/<[^>]+>/g,' ').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim();
 async function get(url){const c=new AbortController();const t=setTimeout(()=>c.abort(),20000);try{const r=await fetch(url,{headers:{'user-agent':UA},redirect:'follow',signal:c.signal});return{ok:r.ok,url:r.url,html:r.ok?await r.text():''}}catch{return{ok:false,url,html:''}}finally{clearTimeout(t)}}
@@ -22,6 +22,10 @@ for(const s of reg){const seeds=s.seeds||[s.url];const pat=s.link_pattern?new Re
     const text=strip(p.html);let c;try{c=await extract(text)}catch(e){held.push({source:s.id,url:u,reason:'extraction_failed: '+e.message});continue}
     const chk=checkCandidate(c,{sourceUrl:s.url,pageUrl:p.url,pageText:text,today});
     (chk.ok?published:held).push({source:s.id,url:p.url,candidate:c,ethiopia_status:chk.ethiopia_status,fails:chk.fails})}}
+const RANK={Eligible:0,Likely:1,Check:2};const keyOf=x=>String(x.candidate.organisation||'').toLowerCase().replace(/[^a-z0-9]/g,'')+'|'+x.candidate.deadline;
+const groups=new Map();for(const x of published){const k=keyOf(x);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(x)}
+const merged=[];for(const g of groups.values()){g.sort((a,b)=>(RANK[a.ethiopia_status]??3)-(RANK[b.ethiopia_status]??3));const [best,...rest]=g;best.also_at=rest.map(r=>r.url);merged.push(best)}
+published.length=0;published.push(...merged);
 writeFileSync('out/published-candidates.json',JSON.stringify(published,null,2));writeFileSync('out/held.json',JSON.stringify(held,null,2));
 const tally={};for(const h of held){for(const r of (h.reason?[h.reason.split(':')[0]]:h.fails))tally[h.source+' | '+r]=(tally[h.source+' | '+r]||0)+1}
 console.log('HELD REASONS',JSON.stringify(tally,null,1));
