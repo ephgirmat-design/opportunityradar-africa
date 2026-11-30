@@ -1,0 +1,42 @@
+{
+  "updated_at": "2026-11-30",
+  "opportunities": [],
+  "sources": [
+    {
+      "name": "ReliefWeb Jobs",
+      "type": "Development jobs",
+      "url": "https://reliefweb.int/jobs",
+      "description": "Humanitarian and development vacancies. Filter by country, including Ethiopia."
+    },
+    {
+      "name": "UNDP Careers",
+      "type": "Development jobs",
+      "url": "https://www.undp.org/careers",
+      "description": "United Nations Development Programme career portal."
+    },
+    {
+      "name": "UNICEF Careers",
+      "type": "Development jobs",
+      "url": "https://www.unicef.org/careers/",
+      "description": "Vacancies and career information from UNICEF."
+    },
+    {
+      "name": "African Development Bank",
+      "type": "Funding & careers",
+      "url": "https://www.afdb.org/",
+      "description": "Official bank portal. Consult calls, procurement and careers sections."
+    },
+    {
+      "name": "EU Funding & Tenders",
+      "type": "Funding",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home",
+      "description": "European Commission funding calls. Check eligibility for applicants in Africa."
+    },
+    {
+      "name": "Green Climate Fund",
+      "type": "Climate funding",
+      "url": "https://www.greenclimate.fund/",
+      "description": "Official climate finance information, calls and access requirements."
+    }
+  ]
+}
