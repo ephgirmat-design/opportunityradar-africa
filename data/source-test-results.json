@@ -1,0 +1,365 @@
+{
+  "tested_at": "2026-11-30T19:40:32.011Z",
+  "results": [
+    {
+      "id": "reliefweb-api",
+      "tier": "1-primary-feed",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "ungm-notices",
+      "tier": "1-primary-feed",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "eu-funding-tenders",
+      "tier": "1-primary-feed",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "grants-gov",
+      "tier": "1-primary-feed",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "simpler-grants-gov",
+      "tier": "1-primary-feed",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "iki",
+      "tier": "1-funder",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "iki-small-grants",
+      "tier": "1-funder",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "gef-sgp",
+      "tier": "1-funder",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "undp-ethiopia-publications",
+      "tier": "1-funder",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "gcf",
+      "tier": "1-funder",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "adaptation-fund",
+      "tier": "1-funder",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "afdb",
+      "tier": "1-funder",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "undp-procurement",
+      "tier": "1-funder",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "elrha",
+      "tier": "1-funder",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "wellcome",
+      "tier": "1-funder",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "commonwealth-foundation",
+      "tier": "1-funder",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "enabel",
+      "tier": "1-funder",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "unodc-ngos",
+      "tier": "1-funder",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "unwomen-procurement",
+      "tier": "1-funder",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "wcva-wales-africa",
+      "tier": "1-funder",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "sanofi-foundation",
+      "tier": "1-funder",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "un-careers",
+      "tier": "1-employer",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "undp-ethiopia-jobs",
+      "tier": "1-employer",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "unicef-jobs",
+      "tier": "1-employer",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "wfp-careers",
+      "tier": "1-employer",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "fao-jobs",
+      "tier": "1-employer",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "unhcr-careers",
+      "tier": "1-employer",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "iom-careers",
+      "tier": "1-employer",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "au-jobs",
+      "tier": "1-employer",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "plan-jobs",
+      "tier": "1-employer",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "heifer-jobs",
+      "tier": "1-employer",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "africanngos",
+      "tier": "2-lead",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "fundsforngos",
+      "tier": "2-lead",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "developmentaid",
+      "tier": "2-lead",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "terraviva",
+      "tier": "2-lead",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "segal-directory",
+      "tier": "2-lead",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "unjobs",
+      "tier": "2-lead",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "untalent",
+      "tier": "2-lead",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "impactpool",
+      "tier": "2-lead",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    },
+    {
+      "id": "ethiojobs",
+      "tier": "2-lead",
+      "status": 0,
+      "error": "ENOTFOUND",
+      "robots": "unknown",
+      "feeds": 0,
+      "verdict": "blocked_or_down"
+    }
+  ]
+}
