@@ -11,7 +11,7 @@ const reg=JSON.parse(readFileSync('data/sources-registry.json','utf8')).sources.
 mkdirSync('out',{recursive:true});const published=[],held=[];
 for(const s of reg){const list=await get(s.url);if(!list.ok){held.push({source:s.id,reason:'source_not_readable'});continue}
   const links=[...new Set([...list.html.matchAll(/<a\s[^>]*href="([^"#]+)"[^>]*>([\s\S]*?)<\/a>/gi)].map(m=>{try{return{url:new URL(m[1],list.url).href,text:strip(m[2])}}catch{return null}}).filter(x=>x&&x.url.startsWith('https://')&&KEYWORDS.test(x.url+' '+x.text)).map(x=>x.url))].slice(0,MAX_PAGES);
-  for(const u of links){await sleep(1500);const p=await get(u);if(!p.ok){held.push({source:s.id,url:u,reason:'page_not_readable'});continue}
+  for(const u of links){await sleep(7000);const p=await get(u);if(!p.ok){held.push({source:s.id,url:u,reason:'page_not_readable'});continue}
     const text=strip(p.html);let c;try{c=await extract(text)}catch(e){held.push({source:s.id,url:u,reason:'extraction_failed: '+e.message});continue}
     const chk=checkCandidate(c,{sourceUrl:s.url,pageUrl:p.url,pageText:text,today});
     (chk.ok?published:held).push({source:s.id,url:p.url,candidate:c,ethiopia_status:chk.ethiopia_status,fails:chk.fails})}}
